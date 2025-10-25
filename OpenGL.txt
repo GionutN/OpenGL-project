@@ -1,0 +1,7 @@
+//x86 app
+//copy the current solution layout
+//$(SolutionDir)Dependencies\libs; to paste this in the VC++ lib directories
+//$(SolutionDir)Dependencies\includes; include directories
+//glew32s.lib;glfw3.lib;opengl32.lib; are the ones to use
+//GLEW_STATIC to be defined
+//STB_IMAGE_IMPLEMENTATION to be defined
